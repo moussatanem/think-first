@@ -1,0 +1,9 @@
+{
+  "name": "think-first",
+  "description": "While you learn, Claude points you in a direction and leaves the thinking to you.",
+  "version": "0.1.0",
+  "author": { "name": "Moussa Tayeb Nemiche", "url": "https://www.nemiche.com" },
+  "repository": "https://github.com/moussatanem/think-first",
+  "license": "MIT",
+  "keywords": ["learning", "critical-thinking", "skill"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "think-first",
+  "description": "A Claude skill that leaves the thinking to you.",
+  "owner": { "name": "Moussa Tayeb Nemiche" },
+  "plugins": [
+    {
+      "name": "think-first",
+      "source": "./",
+      "description": "While you learn, Claude points you in a direction and leaves the thinking to you."
+    }
+  ]
+}
